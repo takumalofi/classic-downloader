@@ -16,7 +16,6 @@ Yêu cầu: Windows 10/11 (64-bit).
 - Hàng đợi tải song song, tạm dừng/tiếp tục
 - Tiện ích trình duyệt Chrome, Edge, Firefox
 - Khởi động cùng Windows, chạy ẩn dưới khay hệ thống
-
 <p align="center">
   <img src="assets/app.png" width="96" alt="Classic Downloader">
 </p>
